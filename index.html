@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#090d12" />
+    <meta
+      name="description"
+      content="Hip-Hop Brasil: artes, beats e uma nova forma de criar som."
+    />
+    <title>Hip-Hop Brasil — C-DubVidz</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%2335e0df'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial' font-size='38' font-weight='700' fill='%23090d12'%3EM%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav" aria-label="Navegação principal">
+      <a class="brand" href="#inicio" aria-label="Hip-Hop Brasil — início">
+        <span class="brand-mark">M</span>
+        <span>C-DubVidz</span>
+      </a>
+      <a class="nav-link" href="#como-criar">Como criar</a>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-copy">
+          <p class="eyebrow">Som · Arte · Cultura</p>
+          <h1>HIP-HOP <span>BRASIL</span></h1>
+          <p class="intro">
+            Transforme ideias em ritmo. Confira a capa original e ouça o beat
+            de referência criado para inspirar o próximo som.
+          </p>
+          <div class="actions">
+            <button class="button button-primary" id="listen-button" type="button">
+              <span class="play-icon" aria-hidden="true">▶</span>
+              Ouvir o beat
+            </button>
+            <a class="button button-secondary" href="#como-criar">Saiba mais</a>
+          </div>
+        </div>
+
+        <div class="cover-wrap">
+          <div class="cover-glow" aria-hidden="true"></div>
+          <img
+            class="cover"
+            src="assets/c-dubvidz.jpg"
+            alt="Arte circular M VIP sobre fundo claro"
+            width="4096"
+            height="580"
+          />
+          <div class="cover-caption">
+            <span>Capa original</span>
+            <strong>M VIP</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="creation" id="como-criar">
+        <div>
+          <p class="eyebrow">Da ideia ao beat</p>
+          <h2>Crie seu próprio ritmo</h2>
+        </div>
+        <ol class="steps">
+          <li>
+            <span>01</span>
+            <h3>Instale</h3>
+            <p>Prepare o gravador de voz fácil ou uma ferramenta compatível com seu celular.</p>
+          </li>
+          <li>
+            <span>02</span>
+            <h3>Grave</h3>
+            <p>Capture áudio em WMA ou outro formato suportado pelo seu dispositivo.</p>
+          </li>
+          <li>
+            <span>03</span>
+            <h3>Converta</h3>
+            <p>Use sua ferramenta preferida para converter e montar o beat box.</p>
+          </li>
+        </ol>
+      </section>
+    </main>
+
+    <footer>
+      <span>C-DubVidz</span>
+      <a href="https://codigosdascarinhas.blogspot.com/?m=1" target="_blank" rel="noreferrer">
+        Visitar referência
+      </a>
+    </footer>
+
+    <audio id="beat" preload="metadata" src="assets/normalmente.wma"></audio>
+    <script src="script.js"></script>
+  </body>
+</html>
